@@ -5,8 +5,16 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Fri, 18 Dec 2026 21:23:16 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:58:54 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>No rest for reinsurance</title>
+    <link>https://insuranceasianews.com/no-rest-for-reinsurance/</link>
+    <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
+    <pubDate>Sat, 19 Dec 2026 02:58:41 +0000</pubDate>
+    <guid>https://insuranceasianews.com/no-rest-for-reinsurance/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>Buenas Fuentes: Davivienda refuerza seguridad y Circle aplica a licencia en Brasil</title>
     <link>https://iupana.com/2026/12/18/buenas-fuentes-davivienda-refuerza-seguridad/</link>
@@ -407,15 +415,6 @@
     <guid>https://www.insurancejournal.com/news/international/2026/12/18/896438.htm</guid>
     <category>General</category>
     <enclosure url="https://www.insurancejournal.com/app/uploads/2026/12/woolworths-group-logo-on-smartphone-768655626-Despositphotos-580x326.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>El Niño Fuels Surge in Australia Weather Derivatives Trading</title>
-    <link>https://www.insurancejournal.com/news/international/2026/12/18/896442.htm</link>
-    <description>A hot Australian summer is driving a surge in weather derivatives trading, as a powerful El Niño set to peak in coming weeks raises the odds of unusually high temperatures. But this season they are trading as much as 100% above normal, said Maya Muthuswamy , a Melbourne-based weather derivatives broker at TP ICAP. Brokerage TP ICAP Group Plc has seen a 300% increase to a record number of over-the-counter temperature contracts traded for the Australian summer season, which starts in December, according to Kellee Campbell , Sydney-based head of global weather derivatives at the firm.</description>
-    <pubDate>Fri, 18 Dec 2026 11:42:21 +0000</pubDate>
-    <guid>https://www.insurancejournal.com/news/international/2026/12/18/896442.htm</guid>
-    <category>General</category>
-    <enclosure url="https://www.insurancejournal.com/app/uploads/2026/12/sydney-harbour-bridge-during-heat-wave-getty-580x387.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
