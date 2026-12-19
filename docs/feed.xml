@@ -5,8 +5,16 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:58:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 11:12:13 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Japan issues ‘megaquake’ advisory after offshore 7.2-magnitude earthquake</title>
+    <link>https://insuranceasianews.com/japan-issues-megaquake-advisory-after-offshore-7-2-magnitude-earthquake/</link>
+    <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
+    <pubDate>Sat, 19 Dec 2026 11:09:36 +0000</pubDate>
+    <guid>https://insuranceasianews.com/japan-issues-megaquake-advisory-after-offshore-7-2-magnitude-earthquake/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>No rest for reinsurance</title>
     <link>https://insuranceasianews.com/no-rest-for-reinsurance/</link>
@@ -406,15 +414,6 @@
     <guid>https://www.insurancejournal.com/news/international/2026/12/18/896434.htm</guid>
     <category>General</category>
     <enclosure url="https://www.insurancejournal.com/app/uploads/2026/12/alert-on-australian-cyber-security-centre-website-bloomberg-580x387.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Supply Chain Fallout After Woolworths Hack Leaves Australian Farmers Shaken</title>
-    <link>https://www.insurancejournal.com/news/international/2026/12/18/896438.htm</link>
-    <description>Australia’s biggest grocer Woolworths is switching to manual systems, using extra trucks and bypassing distribution centers as it struggles to repair its supply chain 10 days after a cyberattack crippled its logistics operations. The hack , one of a spate of attacks on Australian companies and government agencies in recent weeks, took down Woolworths’ ordering, stock and supply systems and forced a company that accounts for around 40% of all grocery sales in Australia to close its online store during the run-up to Christmas. Woolworths has lost at least A$180 million ($117 million) since the attack on December 8 and the fallout has rippled through the food industry, with farmers and other suppliers reporting that the grocer canceled orders, failed to pick up stock, turned away deliveries and delayed payments.</description>
-    <pubDate>Fri, 18 Dec 2026 11:42:21 +0000</pubDate>
-    <guid>https://www.insurancejournal.com/news/international/2026/12/18/896438.htm</guid>
-    <category>General</category>
-    <enclosure url="https://www.insurancejournal.com/app/uploads/2026/12/woolworths-group-logo-on-smartphone-768655626-Despositphotos-580x326.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
