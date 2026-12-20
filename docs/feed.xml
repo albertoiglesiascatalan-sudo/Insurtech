@@ -5,8 +5,24 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Sun, 20 Dec 2026 11:18:52 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 16:29:17 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Inszone acquires Webb Insurance</title>
+    <link>https://coverager.com/inszone-acquires-webb-insurance/</link>
+    <description>California-based insurance brokerage Webb Insurance (Missouri) has acquired Webb Insurance , an independent agency based in St. Webb, the agency offers commercial and personal insurance, as well as life, disability and long-term care coverage. Michael Webb joined his father’s business in 1991 and has led the agency alongside Scott Taylor since 2014.</description>
+    <pubDate>Sun, 20 Dec 2026 16:26:32 +0000</pubDate>
+    <guid>https://coverager.com/inszone-acquires-webb-insurance/</guid>
+    <category>General</category>
+  </item>
+  <item>
+    <title>Is Progressive coming for Lemonade’s lunch?</title>
+    <link>https://coverager.com/is-progressive-coming-for-lemonades-lunch/</link>
+    <description>And if that’s the case, Progressive may be coming for Lemonade’s lunch. The post Is Progressive coming for Lemonade’s lunch? In our June report, The Tesla of Pet Insurance , we wrote the following about Progressive (page 46): “If Lemonade’s experience is any guide, the bigger opportunity may ultimately be the reverse cross-sell—using pet insurance to sell other products—though that is a question for several years down the road, not six months in.” Six months later, here we are.</description>
+    <pubDate>Sun, 20 Dec 2026 16:26:32 +0000</pubDate>
+    <guid>https://coverager.com/is-progressive-coming-for-lemonades-lunch/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>Scor, Japan Post Insurance close US$18.8bn longevity reinsurance deal and joint vehicle after regulatory approval</title>
     <link>https://insuranceasianews.com/scor-japan-post-insurance-close-us18-8bn-longevity-reinsurance-deal-and-joint-vehicle-after-regulatory-approval/</link>
@@ -396,22 +412,6 @@
     <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
     <pubDate>Fri, 18 Dec 2026 11:42:37 +0000</pubDate>
     <guid>https://insuranceasianews.com/prudential-japan-to-repay-customers-us30-36m-following-financial-services-agency-suspension/</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>FCA acts to support consumers affected by invalid latent defects insurance</title>
-    <link>https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance</link>
-    <description>We have taken action to protect customers affected by invalid latent defects insurance policies following the administration of BCR Legal Group. BCR was responsible for arranging latent defects insurance (LDI), which covers serious structural defects in a building that were not apparent when construction was completed. BCR Latent Defects Ltd (BCR), previously known as BCR Legal Group, has entered administration.</description>
-    <pubDate>Fri, 18 Dec 2026 11:42:27 +0000</pubDate>
-    <guid>https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>FCA fines Equifax £781,000 over failures to protect consumer credit data</title>
-    <link>https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data</link>
-    <description>Equifax is a credit reference agency that holds consumer credit data relating to most UK adults. Equifax only intended to share consumer credit data with the CMC, acting on behalf of consumers pursuing motor finance claims. In this case, Equifax failed to take adequate steps to protect this important data.</description>
-    <pubDate>Fri, 18 Dec 2026 11:42:27 +0000</pubDate>
-    <guid>https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data</guid>
     <category>General</category>
   </item>
 </channel>
