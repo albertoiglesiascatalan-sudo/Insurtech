@@ -5,8 +5,16 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Sun, 20 Dec 2026 16:29:17 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 20:51:14 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Bay Insurance introduces JAX</title>
+    <link>https://coverager.com/bay-insurance-introduces-jax/</link>
+    <description>Florida-based independent insurance agency Bay Insurance has introduced JAX , a bilingual AI-powered insurance assistant represented by a giraffe wearing glasses and a suit. Available 24/7 in English and Spanish, JAX answers questions about homeowners, flood, auto, commercial, motorcycle, boat and golf cart insurance and connects consumers with the agency’s team. Petersburg-based Jax Knows, LLC filed two trademark applications covering the giraffe mascot and the slogan “We Rise Above the Khaos!” Interestingly, the applications extend beyond insurance agency and chatbot services to include the design and development of AI software for insurance agencies, suggesting potential ambitions to offer the technology to other agencies.</description>
+    <pubDate>Sun, 20 Dec 2026 20:50:46 +0000</pubDate>
+    <guid>https://coverager.com/bay-insurance-introduces-jax/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>Inszone acquires Webb Insurance</title>
     <link>https://coverager.com/inszone-acquires-webb-insurance/</link>
@@ -404,14 +412,6 @@
     <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
     <pubDate>Fri, 18 Dec 2026 11:42:38 +0000</pubDate>
     <guid>https://insuranceasianews.com/gallagher-re-tokio-marine-msig-allianz-11-apac-insurance-people-moves-of-the-week/</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>Prudential Japan to repay customers US$30.36m following Financial Services Agency suspension</title>
-    <link>https://insuranceasianews.com/prudential-japan-to-repay-customers-us30-36m-following-financial-services-agency-suspension/</link>
-    <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
-    <pubDate>Fri, 18 Dec 2026 11:42:37 +0000</pubDate>
-    <guid>https://insuranceasianews.com/prudential-japan-to-repay-customers-us30-36m-following-financial-services-agency-suspension/</guid>
     <category>General</category>
   </item>
 </channel>
