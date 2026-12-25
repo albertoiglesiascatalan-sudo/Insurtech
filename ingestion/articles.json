@@ -1,5 +1,27 @@
 [
   {
+    "id": "sompo-and-tokio-marine-back-resilire",
+    "title": "Sompo and Tokio Marine back Resilire",
+    "title_original": "Sompo and Tokio Marine back Resilire",
+    "url": "https://coverager.com/sompo-and-tokio-marine-back-resilire/",
+    "summary": "Investors include Sompo Holdings, Tokio Marine &amp; Nichido Fire Insurance, DEEPCORE, HAKOBUNE, SBI Shinsei Corporate Investment and individual investors. Tokyo-based supply chain risk management startup Resilire has raised an additional $4 million in equity and venture debt, bringing its Series B funding to approximately $15 million. Founded in 2018, Resilire helps manufacturers map their supply chains beyond direct suppliers, monitor disruptions in real time and assess their exposure to natural disasters, accidents and geopolitical risks.",
+    "category": "General",
+    "source": "Coverager",
+    "published_at": "2026-12-25T22:15:31.728504+00:00",
+    "image_url": "",
+    "signal_score": 33,
+    "signal_label": "Inversión",
+    "signal_icon": "💰",
+    "why_matters": "Nueva financiación que puede acelerar la competencia en el sector.",
+    "is_signal": true,
+    "deal": {
+      "amount_m": 0,
+      "amount_str": "—",
+      "round": "Series B"
+    },
+    "amplified": false
+  },
+  {
     "id": "wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027",
     "title": "WTW warns tougher airline insurance renewals will persist into 2027",
     "title_original": "WTW warns tougher airline insurance renewals will persist into 2027",
@@ -9,7 +31,7 @@
     "source": "Reinsurance News",
     "published_at": "2026-12-24T22:21:34.271894+00:00",
     "image_url": "",
-    "signal_score": 14,
+    "signal_score": 12,
     "signal_label": "Cambio de Liderazgo",
     "signal_icon": "👔",
     "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
@@ -27,7 +49,7 @@
     "source": "Reinsurance News",
     "published_at": "2026-12-24T22:21:34.194174+00:00",
     "image_url": "",
-    "signal_score": 14,
+    "signal_score": 12,
     "signal_label": "Cambio de Liderazgo",
     "signal_icon": "👔",
     "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
@@ -45,7 +67,7 @@
     "source": "Coverager",
     "published_at": "2026-12-24T22:21:31.344785+00:00",
     "image_url": "",
-    "signal_score": 15,
+    "signal_score": 13,
     "signal_label": "Disrupción",
     "signal_icon": "🚀",
     "why_matters": "Introduce un modelo o tecnología que puede alterar la cadena de valor.",
@@ -63,7 +85,7 @@
     "source": "Artemis",
     "published_at": "2026-12-24T12:53:44.169057+00:00",
     "image_url": "",
-    "signal_score": 22,
+    "signal_score": 21,
     "signal_label": "Inversión",
     "signal_icon": "💰",
     "why_matters": "Nueva financiación que puede acelerar la competencia en el sector.",
@@ -81,7 +103,7 @@
     "source": "Artemis",
     "published_at": "2026-12-24T12:53:44.047539+00:00",
     "image_url": "",
-    "signal_score": 15,
+    "signal_score": 14,
     "signal_label": "Inversión",
     "signal_icon": "💰",
     "why_matters": "Nueva financiación que puede acelerar la competencia en el sector.",
@@ -103,7 +125,7 @@
     "source": "Artemis",
     "published_at": "2026-12-24T12:53:43.943376+00:00",
     "image_url": "",
-    "signal_score": 29,
+    "signal_score": 28,
     "signal_label": "Inversión",
     "signal_icon": "💰",
     "why_matters": "Nueva financiación que puede acelerar la competencia en el sector.",
@@ -121,7 +143,7 @@
     "source": "Reinsurance News",
     "published_at": "2026-12-24T12:53:43.629514+00:00",
     "image_url": "",
-    "signal_score": 38,
+    "signal_score": 37,
     "signal_label": "M&A",
     "signal_icon": "🤝",
     "why_matters": "Consolida el mercado y puede redefinir la competencia en el sector.",
@@ -139,7 +161,7 @@
     "source": "Reinsurance News",
     "published_at": "2026-12-24T12:53:43.523142+00:00",
     "image_url": "",
-    "signal_score": 8,
+    "signal_score": 7,
     "signal_label": "",
     "signal_icon": "",
     "why_matters": "",
@@ -157,7 +179,7 @@
     "source": "Reinsurance News",
     "published_at": "2026-12-24T12:53:43.430917+00:00",
     "image_url": "",
-    "signal_score": 15,
+    "signal_score": 14,
     "signal_label": "Clima & Catástrofes",
     "signal_icon": "🌪️",
     "why_matters": "Impacto directo en exposición, pricing y reservas del sector.",
@@ -775,7 +797,7 @@
     "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
     "is_signal": false,
     "deal": null,
-    "amplified": true
+    "amplified": false
   },
   {
     "id": "neptune-flood-surpasses-350000-policies-in-force",
@@ -1315,7 +1337,7 @@
     "why_matters": "",
     "is_signal": false,
     "deal": null,
-    "amplified": true
+    "amplified": false
   },
   {
     "id": "persia-international-bank-plc-intention-to-enter-administration",
@@ -1409,7 +1431,7 @@
     "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
     "is_signal": false,
     "deal": null,
-    "amplified": true
+    "amplified": false
   },
   {
     "id": "competitive-pressures-to-continue-with-greater-scrutiny-of-pricing-adequacy-govr",
@@ -9082,24 +9104,6 @@
     "signal_icon": "👔",
     "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
     "is_signal": true,
-    "deal": null,
-    "amplified": false
-  },
-  {
-    "id": "aon-launches-new-advisory-division-to-help-re-insurers-navigate-complex-challeng",
-    "title": "Aon launches new advisory division to help re/insurers navigate complex challenges",
-    "title_original": "Aon launches new advisory division to help re/insurers navigate complex challenges",
-    "url": "https://www.reinsurancene.ws/aon-launches-new-advisory-division-to-help-re-insurers-navigate-complex-challenges/",
-    "summary": "As regulatory shifts, capital pressures, technological advancements, and evolving business strategies shape today’s complex risk environment, Aon Advisory brings advice and execution together to help clients navigate market challenges and capitalise on growth opportunities with heightened confidence. Aon, a global professional services firm, has announced the launch of Aon Advisory, a new initiative that brings together consulting, analytics and technology with the support of over 600 colleagues to help insurers and reinsurers make better informed strategic, operational and financial decisions. Aon Advisory’s capabilities are organized around Property & Casualty; Life; and Health & Benefits to align with client need and help deliver value in multiple ways, including: “Insurers and reinsurers are facing increasingly consequential decisions that span strategy, capital, risk, technology and talent,” said Sherif Zakhary, CEO of Aon Advisory.",
-    "category": "General",
-    "source": "Reinsurance News",
-    "published_at": "2026-12-02T09:38:18.215865+00:00",
-    "image_url": "",
-    "signal_score": 17,
-    "signal_label": "Disrupción",
-    "signal_icon": "🚀",
-    "why_matters": "Introduce un modelo o tecnología que puede alterar la cadena de valor.",
-    "is_signal": false,
     "deal": null,
     "amplified": false
   }
