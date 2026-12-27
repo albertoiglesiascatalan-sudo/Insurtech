@@ -5,8 +5,16 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Sun, 27 Dec 2026 03:08:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 12:15:43 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Intact adds climate risk assessment to its app</title>
+    <link>https://coverager.com/intact-adds-climate-risk-assessment-to-its-app/</link>
+    <description>Canadian insurer Intact Insurance has introduced a Climate Risk Assessment feature in its mobile app, allowing customers to assess their homes’ exposure to extreme weather. The assessment is part of Home Helper, a free feature that creates personalized seasonal maintenance plans and sends reminders when components of a home need servicing or replacing. Intact’s prevention ecosystem also includes Jiffy , a home services marketplace that connects customers with professionals to complete more complex maintenance tasks.</description>
+    <pubDate>Sun, 27 Dec 2026 12:15:20 +0000</pubDate>
+    <guid>https://coverager.com/intact-adds-climate-risk-assessment-to-its-app/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>Sompo and Tokio Marine back Resilire</title>
     <link>https://coverager.com/sompo-and-tokio-marine-back-resilire/</link>
@@ -404,14 +412,6 @@
     <description>To view the full article and get unlimited access to InsuranceAsia News's exclusive insight across 5,000+ articles</description>
     <pubDate>Wed, 23 Dec 2026 03:51:42 +0000</pubDate>
     <guid>https://insuranceasianews.com/zheng-xiaowei-approved-as-general-manager-of-mainland-chinas-first-captive-insurer/</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>Court Limits Texas Lawsuit Over Tylenol’s Alleged Autism Risk</title>
-    <link>https://www.insurancejournal.com/news/southcentral/2026/12/22/896941.htm</link>
-    <description>Johnson &amp; Johnson JNJ.N and Kenvue Inc won dismissal of some claims on Tuesday in a lawsuit by the state of Texas accusing them of deceptively marketing Tylenol to conceal a possible link to autism. A Texas appeals court ruled the state could not use Texas-specific fraud laws to challenge J&amp;J’s 2023 spinoff of Kenvue or J&amp;J’s marketing of the drug in Texas. The decision leaves only the state’s deceptive marketing claims against Kenvue Brands, the subsidiary that now sells and markets the drug in Texas.</description>
-    <pubDate>Wed, 23 Dec 2026 03:51:30 +0000</pubDate>
-    <guid>https://www.insurancejournal.com/news/southcentral/2026/12/22/896941.htm</guid>
     <category>General</category>
   </item>
 </channel>

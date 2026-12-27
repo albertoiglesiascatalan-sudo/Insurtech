@@ -1,5 +1,23 @@
 [
   {
+    "id": "intact-adds-climate-risk-assessment-to-its-app",
+    "title": "Intact adds climate risk assessment to its app",
+    "title_original": "Intact adds climate risk assessment to its app",
+    "url": "https://coverager.com/intact-adds-climate-risk-assessment-to-its-app/",
+    "summary": "Canadian insurer Intact Insurance has introduced a Climate Risk Assessment feature in its mobile app, allowing customers to assess their homes’ exposure to extreme weather. The assessment is part of Home Helper, a free feature that creates personalized seasonal maintenance plans and sends reminders when components of a home need servicing or replacing. Intact’s prevention ecosystem also includes Jiffy , a home services marketplace that connects customers with professionals to complete more complex maintenance tasks.",
+    "category": "General",
+    "source": "Coverager",
+    "published_at": "2026-12-27T12:15:20.728641+00:00",
+    "image_url": "",
+    "signal_score": 33,
+    "signal_label": "Clima & Catástrofes",
+    "signal_icon": "🌪️",
+    "why_matters": "Impacto directo en exposición, pricing y reservas del sector.",
+    "is_signal": true,
+    "deal": null,
+    "amplified": false
+  },
+  {
     "id": "sompo-and-tokio-marine-back-resilire",
     "title": "Sompo and Tokio Marine back Resilire",
     "title_original": "Sompo and Tokio Marine back Resilire",
@@ -9085,24 +9103,6 @@
     "signal_label": "Regulación",
     "signal_icon": "⚖️",
     "why_matters": "Puede requerir adaptación regulatoria en los próximos meses.",
-    "is_signal": true,
-    "deal": null,
-    "amplified": false
-  },
-  {
-    "id": "aig-names-rob-hands-as-ceo-of-australia",
-    "title": "AIG names Rob Hands as CEO of Australia",
-    "title_original": "AIG names Rob Hands as CEO of Australia",
-    "url": "https://www.reinsurancene.ws/aig-names-rob-hands-as-ceo-of-australia/",
-    "summary": "(AIG), the global insurance company, has appointed Rob Hands as Chief Executive Officer (CEO) of AIG Australia. Hands has over 25 years of insurance and reinsurance experience, deep expertise in underwriting, and brings longstanding client and broker relationships, after having held senior leadership roles across Asia, Australia, and New Zealand. Before this, he served as the Head of Australia and New Zealand and Strategic Account Executive at AXIS Capital, responsible for all portfolios, including property, catastrophe, casualty, A&H, agriculture, and marine.",
-    "category": "General",
-    "source": "Reinsurance News",
-    "published_at": "2026-12-02T09:38:18.310447+00:00",
-    "image_url": "",
-    "signal_score": 22,
-    "signal_label": "Cambio de Liderazgo",
-    "signal_icon": "👔",
-    "why_matters": "Los cambios de liderazgo suelen anticipar cambios estratégicos.",
     "is_signal": true,
     "deal": null,
     "amplified": false
