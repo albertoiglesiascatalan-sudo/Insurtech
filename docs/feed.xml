@@ -5,8 +5,25 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Mon, 28 Dec 2026 14:59:14 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:20:19 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Can Insurers Stop an AI Agent Mid-Claim?</title>
+    <link>https://iireporter.com/can-insurers-stop-an-ai-agent-mid-claim/</link>
+    <description>(Image source: IIR.) Imagine an AI agent working on a property claim. These are the questions a mid-claim revocation drill should answer before an insurer grants an agent authority to act on live claims. Include the claim and agent identifiers, the scope of the agent’s authority, the time of withdrawal, the affected downstream systems, the last permitted action, the first denied action, canceled work and work that could no longer be reversed.</description>
+    <pubDate>Tue, 29 Dec 2026 01:20:05 +0000</pubDate>
+    <guid>https://iireporter.com/can-insurers-stop-an-ai-agent-mid-claim/</guid>
+    <category>General</category>
+  </item>
+  <item>
+    <title>Businesses Reckon With Big Tickets for Cyber Insurance in 2027</title>
+    <link>https://www.pymnts.com/insurance/2026/businesses-reckon-with-big-tickets-for-cyber-insurance-in-2027/</link>
+    <description>That could leave businesses paying more to stay protected, as S&amp;P Global Ratings expects global cyber premiums to grow up to 5% in 2027 and sees possible U.S. Global cyber insurance premiums could grow as much as 5% in 2027 and between 5% and 10% in 2028, according to S&amp;P Global Ratings, PYMNTS reported Tuesday (Dec. Businesses could increasingly face higher insurance premiums as they give artificial intelligence (AI) agents more control over payments, refunds and purchases.</description>
+    <pubDate>Tue, 29 Dec 2026 01:19:56 +0000</pubDate>
+    <guid>https://www.pymnts.com/insurance/2026/businesses-reckon-with-big-tickets-for-cyber-insurance-in-2027/</guid>
+    <category>General</category>
+    <enclosure url="https://www.pymnts.com/wp-content/uploads/2026/12/cyber-Insurance-AI-cost.jpeg?w=457" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026</title>
     <link>https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/</link>
@@ -398,22 +415,6 @@
     <description>Five years ago, when the George Town Re deal reached its 25th anniversary silver jubilee, the number of relevant deals included in this chart at the time was just 760, while the amount of cumulative issuance we’d tracked was $135 billion as of December 23rd 2021. Today is the thirtieth anniversary of closing for George Town Re Ltd. Since George Town Re settled on December 23rd 1996, we’ve now tracked 1,259 similar deals together amounting to more than $232 billion of issuance.</description>
     <pubDate>Wed, 23 Dec 2026 12:48:18 +0000</pubDate>
     <guid>https://www.artemis.bm/news/30th-anniversary-of-george-town-re-catastrophe-bond-closing-232bn-of-deals-in-thirty-years/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=30th-anniversary-of-george-town-re-catastrophe-bond-closing-232bn-of-deals-in-thirty-years</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>Pelagos Insurance Capital secures $100m Herbie Re 2027-1 catastrophe bond</title>
-    <link>https://www.artemis.bm/news/pelagos-insurance-capital-secures-100m-herbie-re-2027-1-catastrophe-bond/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pelagos-insurance-capital-secures-100m-herbie-re-2027-1-catastrophe-bond</link>
-    <description>Pelagos Insurance Capital has now finalised its latest catastrophe bond sponsorship, pricing the targeted $100 million Herbie Re Ltd. This marks the first catastrophe bond in the Herbie Re series that Pelagos Insurance Capital has sponsored since it became the new brand name for what was Fidelis Insurance Group. Initially, Pelagos Insurance Capital was aiming to secure a $100 million or greater source of fully-collateralized retrocessional protection from the capital markets through this Herbie Re Series 2027-1 issuance.</description>
-    <pubDate>Wed, 23 Dec 2026 12:48:18 +0000</pubDate>
-    <guid>https://www.artemis.bm/news/pelagos-insurance-capital-secures-100m-herbie-re-2027-1-catastrophe-bond/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pelagos-insurance-capital-secures-100m-herbie-re-2027-1-catastrophe-bond</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>Insurers double interest in structured reinsurance as capital management tool, Aon poll finds</title>
-    <link>https://www.reinsurancene.ws/insurers-double-interest-in-structured-reinsurance-as-capital-management-tool-aon-poll-finds/</link>
-    <description>Insurers’ interest in structured reinsurance as a capital management tool has doubled since 2024, with 44% of respondents to Aon’s 2026 P&amp;C Capital Poll citing it in their 2027 capital management plans, up from 22% in the previous survey. According to Aon, structured reinsurance is now the most frequently cited capital source among respondents, reflecting insurers’ “practical need” to manage earnings volatility and capital requirements. Aon explained that increased appetite for structured reinsurance comes as insurers report stronger capital positions, alongside a more measured outlook for premium growth.</description>
-    <pubDate>Wed, 23 Dec 2026 12:48:17 +0000</pubDate>
-    <guid>https://www.reinsurancene.ws/insurers-double-interest-in-structured-reinsurance-as-capital-management-tool-aon-poll-finds/</guid>
     <category>General</category>
   </item>
 </channel>
