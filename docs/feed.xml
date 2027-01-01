@@ -5,8 +5,16 @@
   <link>https://albertoiglesiascatalan-sudo.github.io/Insurtech</link>
   <description>Noticias globales de insurtech, actualizadas cada 6 horas.</description>
   <language>es</language>
-  <lastBuildDate>Fri, 01 Jan 2027 14:04:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:58:31 +0000</lastBuildDate>
   <atom:link href="https://albertoiglesiascatalan-sudo.github.io/Insurtech/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Plover Parametrics goes offline</title>
+    <link>https://coverager.com/plover-parametrics-goes-offline/</link>
+    <description>Following our coverage of Arch Insurance&amp;#8217;s agreement to acquire the policy forms, intellectual property, and distribution rights for Plover Parametrics&amp;#8217; securities class action parametric product, Plover&amp;#8217;s website now returns a &amp;#8220;Page not found&amp;#8221; error. Founded in 2022, Plover Parametrics was a specialty brokerage and general agent that structured surplus lines parametric coverage for natural catastrophes, severe weather, and other emerging risks. Plover had raised $10 million, including a $5 million seed round in 2024, and had a team of about five at the time.</description>
+    <pubDate>Fri, 01 Jan 2027 22:58:03 +0000</pubDate>
+    <guid>https://coverager.com/plover-parametrics-goes-offline/</guid>
+    <category>General</category>
+  </item>
   <item>
     <title>India’s PINC Insurance names Kunal Lalvani as chief business officer, head of outward reinsurance</title>
     <link>https://insuranceasianews.com/indias-pinc-insurance-names-kunal-lalvani-as-chief-business-officer-head-of-outward-reinsurance/</link>
@@ -405,14 +413,6 @@
     <description>Wildfires have destroyed homes and forced hundreds of people to evacuate in New Zealand’s South Island as they burn through thousands of hectares. Fire and Emergency New Zealand said 19 houses have been razed by the fire in a rural area west of Christchurch, and the blaze may take days to extinguish fully. The fire has burned about 2,900 hectares since Thursday [Dec.</description>
     <pubDate>Wed, 30 Dec 2026 13:17:46 +0000</pubDate>
     <guid>https://www.insurancejournal.com/news/international/2026/12/30/897510.htm</guid>
-    <category>General</category>
-  </item>
-  <item>
-    <title>Inszone acquires Quote Texas Insurance</title>
-    <link>https://coverager.com/inszone-acquires-quote-texas-insurance/</link>
-    <description>Inszone Insurance has acquired Quote Texas Insurance, a Burleson, Texas-based agency specializing in commercial insurance for contractors. Founded in 2001 by Shane Hudson and Johnn Hudson, Quote Texas serves businesses across more than 200 industries throughout Texas. The acquisition follows Inszone’s recent purchases of Domitrovich Insurance in Michigan, Corkhill Insurance Agency in Florida and Thrive Insurance in Oklahoma.</description>
-    <pubDate>Wed, 30 Dec 2026 13:17:45 +0000</pubDate>
-    <guid>https://coverager.com/inszone-acquires-quote-texas-insurance/</guid>
     <category>General</category>
   </item>
 </channel>
